@@ -125,7 +125,7 @@ h1,h2,h3{text-wrap:balance}
 .sechead{margin:72px 0 18px;display:grid;gap:6px}
 .sechead h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,4vw,2.5rem);line-height:1.02;letter-spacing:-.015em}
 .sechead h2 em{font-style:italic;color:var(--accent-text)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.grid>.card{grid-column:span 2}.grid>.card:nth-child(n+4){grid-column:span 3}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:5px;align-content:start;box-shadow:var(--shadow-card)}
 .card .fi{width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent-text);display:grid;place-items:center;margin-bottom:8px}
 .card .fi svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -153,7 +153,7 @@ footer b{color:var(--fg);font-weight:650}
   .privacy{grid-template-columns:minmax(0,1fr);padding:24px}
 }
 @media (max-width:760px){
-  .grid{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:minmax(0,1fr)}.grid>.card,.grid>.card:nth-child(n+4){grid-column:auto}
   .card{grid-template-columns:auto minmax(0,1fr);column-gap:14px}
   .card .fi{grid-row:span 3;margin:0}
   .logo{width:30px;height:30px}
@@ -241,7 +241,6 @@ footer b{color:var(--fg);font-weight:650}
     <div class="card"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><span class="tag">Actions</span><b>Keep every promise</b><p>What you promised and what they committed to, with due dates, until it's ticked off.</p></div>
     <div class="card"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9.5 12.5l3.5 3.5L20 9"/><path d="M15 9h5v5"/></svg></span><span class="tag">Growth</span><b>Goals, certificates, training</b><p>SMART goals with check-ins, certificate renewal reminders, menu quiz results and sales contest results for each person.</p></div>
     <div class="card"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span><span class="tag">Insights</span><b>How the team is doing</b><p>1on1s on schedule by team, mood over time, and the sales contest leaderboard.</p></div>
-    <div class="card"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg></span><span class="tag">Copy and export</span><b>BigChip and reports</b><p>A clean summary of each 1on1 to paste into BigChip, never including confidential notes, plus Excel and PDF reports.</p></div>
   </div>
 
   <div class="sechead">
